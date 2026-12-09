@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+        --color-fondo: #0D121C;
+        --color-surface: #1C2333;
+        --color-footer: #1E293B;
+        --color-accent: #D6F98A;
+        --color-text: #FFFFFF;
+        --color-muted: #8A93A6; 
+        --color-on-accent: #0D121C;
+        --color-error: #FF6B6B;
+      }
+    </style>
+</head>
+
+<body class="bg-fondo">
+    <nav class="bg-fondo">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 font-bold">
+                <img src="https://via.placeholder.com/32" alt="Logo" class="w-8 h-8 rounded-lg object-cover">
+                <span class="text-accent">Valhalla</span>
+            </a>
+
+            <ul class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <li><a href="#home" class="hover:text-text transition">Inicio</a></li>
+                <li><a href="#about" class="hover:text-text transition">Nosotros</a></li>
+                <li><a href="#services" class="hover:text-text transition">Servicios</a></li>
+                <li><a href="#faq" class="hover:text-text transition">Preguntas</a></li>
+                <li><a href="#testimonials" class="hover:text-text transition">Testimonios</a></li>
+                <li>
+                    <a href="#prices" class="bg-accent hover:bg-text text-fondo px-4 py-2 rounded-lg transition">
+                        Precios
+                    </a>
+                </li>
+            </ul>
+
+            <button type="button" aria-label="Abrir menú"
+                onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
+                class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 transition cursor-pointer">
+                ☰
+            </button>
+        </div>
+
+        <div id="mobile-menu"
+            class="md:hidden px-4 pb-4 flex flex-col gap-2 text-sm font-medium text-slate-700 border-t border-slate-100 pt-3">
+            <a href="#home" class="py-1.5 hover:text-text">Inicio</a>
+            <a href="#about" class="py-1.5 hover:text-text">Nosotros</a>
+            <a href="#services" class="py-1.5 hover:text-text">Servicios</a>
+            <a href="#fag" class="py-1.5 hover:text-text">Preguntas</a>
+            <a href="#testimonials" class="py-1.5 hover:text-text">Testimonios</a>
+            <a href="#precios"
+                class="mt-1 text-center bg-accent hover:bg-text hover:text-fondo text-white px-4 py-2 rounded-lg transition">
+                precios
+            </a>
+        </div>
+    </nav>
+    <main class="p-20">
+
+        <!-- Seccion de Inicio -->
+        <section id="home" class="flex flex-col items-center justify-center lg:my-30">
+            <h1 class="text-accent text-3xl font-bold text-center mb-4">Soluciones inteligentes
+                para hacer crecer <span class="text-text">tu negocio en
+                    línea</span></h1>
+            <p class="text-text text-center my-4">Auditamos tu código, detectamos riesgos antes de que lleguen a
+                producción y te
+                ayudamos a lanzar software confiable.</p>
+            <div>
+                <input placeholder="email@example.com" type="mail"
+                    class="relative border border-accent rounded-xl px-3 placeholder-text">
+                <button class="absolute bg-accent rounded-xl px-3 ">Suscribirme</button>
+            </div>
+        </section>
+
+        <!-- Seccion de Nosotros -->
+        <section id="about" class="flex flex-col my-30 md:flex-row lg:justify-around md:my-60">
+
+            <div>
+                <span class="bg-accent/10 text-sm text-accent font-bold px-2 rounded-full">Nosotros</span>
+                <h2 class="text-2xl text-text font-bold">El mejor lugar para auditar tu software</h2>
+                <p class="text-sm text-slate-600">Combinamos revisiones humanas y herramientas automáticas para
+                    encontrar errores,
+                    vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                    concretos para corregir.</p>
+                <button class="bg-accent px-3 rounded-xl mt-4 hover:bg-surface hover:text-text">Conoce mas...</button>
+            </div>
+            <img src="./assets/img/developer.jpg" alt="" class="object-cover w-full w-90 rounded-xl">
+        </section>
+
+        <!-- Seccion de servicios -->
+        <section id="services" class="flex flex-col md:flex md:flex-row md:items-center md:justify-center my-30">
+            <div class="mb-20 md:mb-4">
+                <span class="bg-accent/10 text-sm text-accent font-bold px-2 rounded-full">Servicios</span>
+                <h2 class="text-2xl text-text font-bold">El mejor lugar para auditar tu software</h2>
+                <p class="text-sm text-slate-600">tartups, agencias y áreas de TI confían en nosotros para mantener su
+                    software sano
+                    mientras crecen.</p>
+            </div>
+            <div class="grid grid-rows-3 gap-8 items-center justify-between md:gap-10">
+                <div class="flex gap-4">
+                    <span
+                        class="flex w-10 h-10 shrink-0 bg-accent justify-center items-center text-fondo rounded-full">P</span>
+                    <div class="">
+                        <h2 class="text-text text-2xl font-bold">Publicacion</h2>
+                        <p class="text-sm text-slate-600">Planea, revisa y publica cada versión con controles de calidad
+                            automáticos.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <span
+                        class="flex w-10 h-10 shrink-0 bg-accent justify-center items-center text-fondo rounded-full">A</span>
+                    <div>
+                        <h2 class="text-text text-2xl font-bold">Analitica</h2>
+                        <p class="text-sm text-slate-600">Mide el rendimiento de tu aplicación y recibe reportes fáciles
+                            de entender.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <span
+                        class="flex w-10 h-10 shrink-0 bg-accent justify-center items-center text-fondo rounded-full">Ac</span>
+                    <div>
+                        <h2 class="text-text text-2xl font-bold">Acompañamiento</h2>
+                        <p class="text-sm text-slate-600">Un auditor asignado resuelve tus dudas y revisa contigo cada
+                            hallazgo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seccion de Preguntas frecuentes -->
+        <section id="faq" class="flex flex-col my-30 md:flex md:flex-row md:items-center md:justify-center gap-30 mt-20">
+            <div class="grid grid-rows-3 gap-4">
+                <div>
+                    <details class="border-b border-slate-800">
+                        <summary class="text-text/80">¿Cómo me registro en el servicio? </summary>
+                        <p class="text-text/80">Déjanos tu correo y un asesor te contactará en
+                            menos de 24 horas.</p>
+                    </details>
+                </div>
+                <div>
+                    <details class="border-b border-slate-800">
+                        <summary class="text-text/80">¿Cómo me registro en el servicio? </summary>
+                        <p class="text-text/80">Déjanos tu correo y un asesor te contactará en
+                            menos de 24 horas.</p>
+                    </details>
+                </div>
+                <div>
+                    <details class="border-b border-slate-800">
+                        <summary class="text-text/80">¿Cómo me registro en el servicio? </summary>
+                        <p class="text-text/80">Déjanos tu correo y un asesor te contactará en
+                            menos de 24 horas.</p>
+                    </details>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-2xl text-text font-bold my-4">¿Cómo podemos ayudarte?</h2>
+                <p class="text-sm text-slate-600 my-2">Suscríbete a nuestro boletín y recibe novedades
+                    sobre seguridad y buenas prácticas.</p>
+                <input placeholder="email@example.com" type="mail"
+                    class="relative border border-accent rounded-xl px-3 placeholder-text">
+                <button class="absolute bg-accent rounded-xl px-3 ">Suscribirme</button>
+            </div>
+        </section>
+
+        <!-- Seccion de testimonios -->
+        <section id="testimonials" class="my-50">
+
+            <div class="flex flex-row mb-5 items-center justify-between lg:justify-around">
+                <div>
+                    <span class="bg-accent/10 text-sm text-accent font-bold px-2 rounded-full">Testimonios</span>
+                    <h2 class="text-2xl text-text font-bold">Lo que dicen nuestros clientes</h2>
+                </div>
+                <div class="flex gap-4">
+                    <span
+                        class="flex w-10 h-10 shrink-0 bg-accent justify-center items-center text-fondo rounded-full">L</span>
+                    <span
+                        class="flex w-10 h-10 shrink-0 bg-surface justify-center items-center text-accent rounded-full">R</span>
+                </div>
+            </div>
+            <div class="grid grid-rows-1 gap-4 md:grid-cols-4 md:gap-4">
+                <article class="bg-accent rounded-xl px-5 py-3">
+                    <div class="flex gap-4">
+                        <img src="./assets/img/persona1.jpeg" alt="" class="w-10 h-10 rounded-full object-cover">
+                        <h3c class="text-text font-bold">Amelia Ortiz</h3>
+                    </div>
+
+                    <p class="text-sm text-slate-600">Encontraron en una semana problemas que
+                        llevábamos meses sin ver. El reporte fue clarísimo.</p>
+                </article>
+                <article class="bg-surface rounded-xl px-5 py-3">
+                    <div class="flex gap-4">
+                        <img src="./assets/img/persona2.avif" alt="" class="w-10 h-10 rounded-full object-cover">
+                        <h3c class="text-text font-bold ">Jacobo Restrepo, <span class="text-sm ">CTO</span> </h3>
+                    </div>
+                    <p class="text-sm text-slate-600">Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                        Ahora auditamos cada trimestre.</p>
+                </article>
+                <article class="bg-surface rounded-xl px-5 py-3">
+                    <div class="flex gap-4">
+                        <img src="./assets/img/persona3.jpeg" alt="" class="w-10 h-10 rounded-full object-cover">
+                        <h3c class="text-text font-bold">Mariana Quintero, <span class="text-sm">Líder de
+                                producto</span></h3>
+                    </div>
+
+                    <p class="text-sm text-slate-600">Por fin un reporte técnico que todo el equipo
+                        entiende. Las prioridades quedaron claras desde el día uno.</p>
+                </article>
+                <article class="bg-surface rounded-xl px-5 py-3">
+                    <div class="flex gap-4">
+                        <img src="./assets/img/persona4.jpeg" alt="" class="w-10 h-10 rounded-full object-cover">
+                        <h3 class="text-text font-bold">jesus david, <span class="text-sm">TL</span></h3>
+                    </div>
+                    <p class="text-sm text-slate-600">Justo lo que diria una bandida</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seccion precios -->
+        <section id="prices">
+            <div class="flex flex-row mb-5 items-center justify-between lg:justify-around">
+                <div class="mb-6">
+                    <span class="bg-accent/10 text-sm text-accent font-bold px-2 rounded-full">Precios</span>
+                    <h2 class="text-2xl text-text font-bold">Nuestros precios</h2>
+                </div>               
+            </div>
+            <div class="flex flex-col md:flex-row md:gap-4 gap-8">                
+                <article
+                    class="flex flex-col sm:flex-row bg-surface rounded-2xl   shadow-lg p-6 gap-6">                    
+                    <div class="flex-1">
+                        <div
+                            class="inline-block bg-accent text-fondo px-2 py-1 rounded-full text-xs font-seminbold uppercase tracking-wider">
+                            nuevo</div>
+                        <p class="text-slate-600 text-sm">dominio de flexbox y grid en tailwindcss
+                            aprende a maquetar interfaces limpias sin escribir css a mano ni perder el ritmo
+                        </p>
+                        <div class="flex justify-between mt-4 border-t border-slate-400">
+                            <span class="mt-4 text-text">29$ USD</span>
+                            <button class="bg-accent rounded-lg px-2 mt-4 hover:bg-indigo-200 transition">Inscribirse
+                                ahora</button>
+                        </div>
+                    </div>
+                </article>
+                <article
+                    class="flex flex-col sm:flex-row bg-surface rounded-2xl   shadow-lg p-6 gap-6 -translate-y-4">                    
+                    <div class="flex-1">
+                        <div
+                            class="inline-block bg-accent text-fondo px-2 py-1 rounded-full text-xs font-seminbold uppercase tracking-wider">
+                            nuevo</div>
+                        <p class="text-slate-600 text-sm">dominio de flexbox y grid en tailwindcss
+                            aprende a maquetar interfaces limpias sin escribir css a mano ni perder el ritmo
+                        </p>
+                        <div class="flex justify-between mt-4 border-t border-slate-400">
+                            <span class="mt-4 text-text">29$ USD</span>
+                            <button class="bg-accent rounded-lg px-2 mt-4 hover:bg-indigo-200 transition">Inscribirse
+                                ahora</button>
+                        </div>
+                    </div>
+                </article>
+                <article
+                    class="flex flex-col sm:flex-row bg-surface rounded-2xl   shadow-lg p-6 gap-6">                    
+                    <div class="flex-1">
+                        <div
+                            class="inline-block bg-accent text-fondo px-2 py-1 rounded-full text-xs font-seminbold uppercase tracking-wider">
+                            nuevo</div>
+                        <p class="text-slate-600 text-sm">dominio de flexbox y grid en tailwindcss
+                            aprende a maquetar interfaces limpias sin escribir css a mano ni perder el ritmo
+                        </p>
+                        <div class="flex justify-between mt-4 border-t border-slate-400">
+                            <span class="mt-4 text-text">29$ USD</span>
+                            <button class="bg-accent rounded-lg px-2 mt-4 hover:bg-indigo-200 transition">Inscribirse
+                                ahora</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <!-- Seccion footer -->
+    <footer class="flex flex-row items-center justify-between h-15 bg-surface px-4">
+        <p class="text-sm text-slate-600">© 2026 Valhalla. Todos los derechos reservados.</p>
+        <div class="flex gap-4">
+            <a href="#about" class="text-slate-600">Nosotros</a>
+            <a href="#services" class="text-slate-600">Servicios</a>
+            <a href="#testimonials" class="text-slate-600">Testimonios</a>
+            <a href="#home" class="text-slate-600">Vorver arriba</a>
+        </div>
+    </footer>
+</body>
+
+</html>
